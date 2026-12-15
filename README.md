@@ -50,33 +50,14 @@
 
 ## 🛠 Skills
 
-**Server / OS** &nbsp;
-<img src="https://img.shields.io/badge/Windows_Server-0078D4?style=flat-square&logo=windows&logoColor=white">
-<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black">
-<sub>WSFC · AD · 파일/FTP 서버 · Ubuntu · CentOS</sub>
-
-**Cloud** &nbsp;
-<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white">
-<sub>VPC · EC2 · ALB · Auto Scaling · RDS · S3 · IAM · CloudWatch · CloudFormation</sub>
-
-**Network / Security** &nbsp;
-<sub>TCP/IP · 방화벽·NAT 정책 · VPC 서브넷·라우팅 설계 · Security Group / Network ACL · 엔드포인트 보안</sub>
-
-**Database** &nbsp;
-<img src="https://img.shields.io/badge/MS_SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white">
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white">
-<img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white">
-
-**Automation / DevOps** &nbsp;
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
-<img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white">
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white">
-
-**Development** &nbsp;
-<img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white">
-<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white">
-<img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white">
+| 분야 | 기술 |
+|---|---|
+| **Server / OS** | Windows Server (WSFC, AD, 파일·FTP 서버), Linux (Ubuntu, CentOS) |
+| **Cloud** | AWS: VPC, EC2, ALB, Auto Scaling, RDS, S3, IAM, CloudWatch, CloudFormation |
+| **Network / Security** | TCP/IP, 방화벽·NAT 정책, VPC 서브넷·라우팅 설계, Security Group·Network ACL, 엔드포인트 보안 |
+| **Database** | MS SQL Server, MySQL, Redis |
+| **Automation / DevOps** | Python, PowerShell, Docker, GitHub Actions |
+| **Development** | Java, Spring Boot, Flutter |
 
 <br/>
 
